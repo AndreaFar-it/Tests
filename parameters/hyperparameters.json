@@ -1,0 +1,1 @@
+{"emb_dim": 512, "hidden_size": 512, "num_layers": 2, "epoche": 30, "batch_size": 128, "learning_rate": 0.0001}
